@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salário-Maternidade | Alysson Viana Advocacia</title>
+  <meta name="description" content="Página profissional sobre salário-maternidade. Atendimento jurídico online para gestantes, mães recentes, trabalhadoras rurais, MEIs, autônomas e desempregadas." />
+  <meta name="theme-color" content="#081A2F" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <span>Salário-maternidade · Atendimento online pelo WhatsApp</span>
+    <a href="index.html">Voltar ao início</a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">AV</span>
+      <span><strong>Alysson Viana Advocacia</strong><small>OAB/PI 26605 · Direito Previdenciário</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#quem-tem-direito">Quem tem direito</a>
+      <a href="#duplo-beneficio">Dois benefícios?</a>
+      <a href="#formulario">Analisar caso</a>
+      <a class="nav-cta" href="https://wa.me/5589994400697?text=Ol%C3%A1%2C%20quero%20analisar%20meu%20direito%20ao%20sal%C3%A1rio-maternidade." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+    <button class="menu-btn" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main>
+    <section class="hero hero-maternity">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Salário-Maternidade · INSS</p>
+          <h1>Você que está gestante pode ter direito ao salário-maternidade.</h1>
+          <p class="hook">E atenção: em situações específicas, você pode ter até <strong>dois salários-maternidade</strong>, dependendo dos vínculos, contribuições e da análise do caso concreto.</p>
+          <p class="lead">O benefício pode ser devido para gestantes, mães recentes, adotantes, trabalhadoras rurais, MEIs, autônomas e até mulheres desempregadas que ainda mantêm qualidade de segurada.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5589994400697?text=Ol%C3%A1%2C%20estou%20gestante%20ou%20tive%20filho%20recentemente%20e%20quero%20saber%20se%20tenho%20direito%20ao%20sal%C3%A1rio-maternidade." target="_blank" rel="noopener">Falar com Advogado pelo WhatsApp</a>
+            <a class="btn btn-secondary" href="https://www.instagram.com/alysson.viana.adv?igsh=NnU4aXhjbXZlYnJw" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <aside class="form-card reveal delay-1" id="formulario">
+          <span class="card-tag">Análise inicial</span>
+          <h2>Envie seu caso pelo WhatsApp</h2>
+          <p>Preencha os dados abaixo. Ao enviar, você será direcionada para o WhatsApp com a mensagem pronta.</p>
+          <form id="caseForm">
+            <label>Nome completo<input type="text" id="nome" placeholder="Digite seu nome" required></label>
+            <label>Situação<select id="situacao" required><option value="">Selecione</option><option>Estou gestante</option><option>Tive filho recentemente</option><option>Sou trabalhadora rural</option><option>Sou MEI/autônoma</option><option>Estou desempregada</option><option>Tive o pedido negado</option></select></label>
+            <label>Você contribuiu para o INSS?<select id="contribuiu" required><option value="">Selecione</option><option>Sim</option><option>Não</option><option>Não sei informar</option></select></label>
+            <label>Mensagem<textarea id="mensagem" rows="4" placeholder="Conte resumidamente seu caso"></textarea></label>
+            <button class="btn btn-primary full" type="submit">Enviar formulário pelo WhatsApp</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="quem-tem-direito">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Quem pode ter direito</p>
+          <h2>O salário-maternidade não é apenas para quem trabalha de carteira assinada.</h2>
+          <p>Existem várias situações que podem gerar direito ao benefício, desde que preenchidos os requisitos legais.</p>
+        </div>
+        <div class="cards-3 cards-6">
+          <article class="service-card reveal"><span>01</span><h3>Gestante CLT</h3><p>Quem trabalha com carteira assinada pode ter direito ao afastamento e ao benefício.</p></article>
+          <article class="service-card reveal delay-1"><span>02</span><h3>MEI ou autônoma</h3><p>Contribuintes individuais podem receber, desde que cumpram os requisitos de contribuição.</p></article>
+          <article class="service-card reveal delay-2"><span>03</span><h3>Trabalhadora rural</h3><p>Segurada especial pode ter direito mesmo sem contribuições mensais, mediante prova rural.</p></article>
+          <article class="service-card reveal"><span>04</span><h3>Desempregada</h3><p>Pode haver direito se ainda estiver no período de manutenção da qualidade de segurada.</p></article>
+          <article class="service-card reveal delay-1"><span>05</span><h3>Adoção ou guarda</h3><p>O benefício também pode ser analisado em casos de adoção ou guarda judicial.</p></article>
+          <article class="service-card reveal delay-2"><span>06</span><h3>Pedido negado</h3><p>Se o INSS negou, pode ser possível apresentar recurso ou ação, conforme o caso.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlight" id="duplo-beneficio">
+      <div class="container split-grid">
+        <div class="reveal">
+          <p class="eyebrow">Ponto importante</p>
+          <h2>Você pode ter até dois salários-maternidade?</h2>
+          <p class="text-muted">Sim, em algumas situações específicas, a mulher pode ter direito a mais de um salário-maternidade quando possui vínculos ou categorias diferentes que permitam a concessão, como emprego formal e contribuição individual, por exemplo.</p>
+          <p class="notice">Essa possibilidade depende da análise dos vínculos, contribuições, datas, categoria de segurada e documentos. Por isso, é importante avaliar o caso antes de fazer o pedido.</p>
+          <a class="btn btn-primary" href="https://wa.me/5589994400697?text=Ol%C3%A1%2C%20quero%20saber%20se%20posso%20ter%20direito%20a%20um%20ou%20dois%20sal%C3%A1rios-maternidade." target="_blank" rel="noopener">Verificar meu caso pelo WhatsApp</a>
+        </div>
+        <div class="premium-panel reveal delay-1">
+          <h3>Documentos que ajudam na análise</h3>
+          <ul class="check-list">
+            <li>Documento pessoal e CPF</li>
+            <li>Carteira de trabalho, CNIS ou comprovantes de contribuição</li>
+            <li>Certidão de nascimento ou atestado médico da gestação</li>
+            <li>Comprovantes de atividade rural, se for o caso</li>
+            <li>Carta de indeferimento do INSS, se já houve pedido negado</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="container split-grid">
+        <div class="steps reveal">
+          <div><strong>1</strong><span>Você envia as informações pelo formulário ou WhatsApp.</span></div>
+          <div><strong>2</strong><span>O escritório verifica vínculos, contribuições e documentos.</span></div>
+          <div><strong>3</strong><span>Você recebe orientação sobre a estratégia mais adequada.</span></div>
+          <div><strong>4</strong><span>Se contratado, o caso é acompanhado até a conclusão possível.</span></div>
+        </div>
+        <div class="reveal delay-1">
+          <p class="eyebrow">Atendimento seguro</p>
+          <h2>Evite perder prazo, fazer pedido incompleto ou deixar valores para trás.</h2>
+          <p class="text-muted">Uma análise técnica pode identificar documentos ausentes, contribuições não consideradas e possibilidades que muitas pessoas desconhecem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-box reveal">
+        <div>
+          <p class="eyebrow">Último passo</p>
+          <h2>Quer saber se você tem direito?</h2>
+          <p>Clique no botão abaixo e converse pelo WhatsApp com o escritório.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://wa.me/5589994400697?text=Ol%C3%A1%2C%20quero%20atendimento%20sobre%20sal%C3%A1rio-maternidade." target="_blank" rel="noopener">Falar com Advogado pelo WhatsApp</a>
+          <a class="btn btn-secondary" href="https://www.instagram.com/alysson.viana.adv?igsh=NnU4aXhjbXZlYnJw" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><strong>Alysson Viana Advocacia</strong><p>Direito é proteção. Informação é poder.</p><small>OAB/PI 26605 · Previdenciário e Trabalhista</small></div>
+      <div><strong>Atendimento</strong><p>Online pelo WhatsApp<br>Picos/PI e todo o Brasil</p></div>
+      <div><strong>Contato</strong><p>WhatsApp: (89) 99440-0697<br><a href="https://www.instagram.com/alysson.viana.adv?igsh=NnU4aXhjbXZlYnJw" target="_blank" rel="noopener">@alysson.viana.adv</a></p></div>
+    </div>
+    <div class="footer-bottom">© 2026 Alysson Viana Advocacia. Conteúdo informativo. Não há promessa de resultado. Cada caso depende de análise individual.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
